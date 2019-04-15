@@ -3,6 +3,10 @@ Table in database:
 ![](https://github.com/TheBestSoftInTheWorld/SpringBoot_2_different_connections_to_the_database/blob/master/src/main/resources/database.JPG)
 1) Connection to database by propertise file
 
+Result:
+
+![](https://github.com/TheBestSoftInTheWorld/SpringBoot_2_different_connections_to_the_database/blob/master/src/main/resources/tomcat_api_articles.JPG)
+
 2) Connection to database by Wildfly
 
 Result:
