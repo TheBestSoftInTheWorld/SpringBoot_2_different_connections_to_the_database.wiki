@@ -18,14 +18,13 @@ Result:
 
 2) Connection to database by Wildfly
 
-
 profile: dev
 
-![](https://github.com/TheBestSoftInTheWorld/SpringBoot_2_different_connections_to_the_database/blob/master/src/main/resources/properties_wildfly.JPG)
+![](https://github.com/TheBestSoftInTheWorld/SpringBoot_2_different_connections_to_the_database/blob/master/src/main/resources/dev_prod.JPG)
 
 propertise file:
 
-![](https://github.com/TheBestSoftInTheWorld/SpringBoot_2_different_connections_to_the_database/blob/master/src/main/resources/dev_prod.JPG)
+![](https://github.com/TheBestSoftInTheWorld/SpringBoot_2_different_connections_to_the_database/blob/master/src/main/resources/properties_wildfly.JPG)
 
 Result:
 
