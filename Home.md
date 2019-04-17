@@ -18,7 +18,7 @@ Result:
 
 2) Connection to database by Wildfly
 
-profile: dev
+profile: dev-prod
 
 ![](https://github.com/TheBestSoftInTheWorld/SpringBoot_2_different_connections_to_the_database/blob/master/src/main/resources/dev_prod.JPG)
 
